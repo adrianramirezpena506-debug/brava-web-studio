@@ -3,9 +3,6 @@ const WHATSAPP_NUMBER = "50670030321";
 const WHATSAPP_MESSAGES = {
   navbar: 'Hola, vi la página de Brava Web Studio y quisiera recibir información para crear o mejorar la página web de mi negocio.',
   hero: 'Hola, vi la página de Brava Web Studio y quisiera recibir información para crear o mejorar la página web de mi negocio.',
-  basic: 'Hola, estoy interesado en el plan Página Básica de ₡60.000. Quisiera contarles sobre mi negocio.',
-  professional: 'Hola, estoy interesado en el plan Página Profesional de ₡100.000. Quisiera contarles sobre mi negocio.',
-  premium: 'Hola, estoy interesado en el plan Página Premium de ₡140.000. Quisiera contarles sobre mi negocio.',
   final: 'Hola, vi la página de Brava Web Studio. Quisiera recibir una cotización para crear o mejorar la página web de mi negocio.',
   floating: 'Hola, vi la página de Brava Web Studio. Quisiera recibir una cotización para crear o mejorar la página web de mi negocio.',
 }

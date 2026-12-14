@@ -749,7 +749,8 @@ h3 {
 
 .project-featured { grid-column: 1 / -1; }
 .project-medium { grid-column: span 6; }
-.project-support { grid-column: span 4; }
+.project-support { grid-column: span 6; }
+[data-project="la-encantada"] img { object-position: right center; }
 
 .project-visual {
   position: relative;
@@ -923,168 +924,6 @@ h3 {
 }
 
 .project-support .project-info h3 { font-size: 1.35rem; }
-
-.pricing-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  align-items: center;
-  gap: 16px;
-}
-
-.price-card {
-  position: relative;
-  display: flex;
-  min-height: 720px;
-  padding: 32px;
-  flex-direction: column;
-  border: 1px solid var(--glass-border);
-  border-radius: 26px;
-  background: rgba(255,255,255,.022);
-  box-shadow: inset 0 1px rgba(255,255,255,.04);
-}
-
-.price-featured {
-  min-height: 775px;
-  padding-top: 43px;
-  border-color: rgba(139,92,246,.55);
-  background: linear-gradient(165deg, rgba(124,58,237,.13), rgba(59,130,246,.04) 42%, rgba(255,255,255,.02));
-  box-shadow: 0 0 0 1px rgba(59,130,246,.12), 0 25px 90px rgba(76,29,149,.17), inset 0 1px rgba(255,255,255,.08);
-  transform: scale(1.035);
-}
-
-.recommended {
-  position: absolute;
-  top: -14px;
-  left: 50%;
-  padding: 8px 14px;
-  border: 1px solid rgba(255,255,255,.18);
-  border-radius: 99px;
-  background: var(--primary-gradient);
-  box-shadow: 0 8px 24px rgba(124,58,237,.35);
-  font-size: .61rem;
-  font-weight: 700;
-  letter-spacing: .15em;
-  transform: translateX(-50%);
-}
-
-.price-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.price-top p {
-  margin: 0;
-  color: #c4b5fd;
-  font-size: .69rem;
-  font-weight: 700;
-  letter-spacing: .13em;
-}
-
-.price-top span {
-  padding: 7px 10px;
-  border: 1px solid rgba(255,255,255,.08);
-  border-radius: 99px;
-  color: #92929c;
-  font-size: .66rem;
-}
-
-.price-card h3 {
-  margin: 29px 0 15px;
-  font-size: 2.6rem;
-  letter-spacing: -.06em;
-}
-
-.price-description {
-  min-height: 74px;
-  margin-bottom: 22px;
-  color: #90909a;
-  font-size: .83rem;
-  line-height: 1.65;
-}
-
-.price-card ul {
-  display: grid;
-  margin: 0 0 28px;
-  padding: 22px 0 0;
-  gap: 11px;
-  border-top: 1px solid rgba(255,255,255,.07);
-  list-style: none;
-}
-
-.price-card li {
-  position: relative;
-  padding-left: 23px;
-  color: #b2b2ba;
-  font-size: .77rem;
-  line-height: 1.45;
-}
-
-.price-card li::before {
-  position: absolute;
-  top: 2px;
-  left: 0;
-  display: grid;
-  width: 15px;
-  height: 15px;
-  place-items: center;
-  border-radius: 50%;
-  background: rgba(139,92,246,.13);
-  color: #a78bfa;
-  content: '✓';
-  font-size: .55rem;
-  font-weight: 700;
-}
-
-.price-card .button {
-  width: 100%;
-  margin-top: auto;
-}
-
-.pricing-conditions {
-  display: grid;
-  grid-template-columns: .7fr 1.3fr;
-  margin-top: 58px;
-  padding: 30px 34px;
-  gap: 28px;
-  border: 1px solid rgba(255,255,255,.07);
-  border-radius: 22px;
-  background: rgba(255,255,255,.018);
-}
-
-.pricing-conditions strong {
-  font-size: 1.08rem;
-  letter-spacing: -.03em;
-}
-
-.pricing-conditions ul {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  margin: 0;
-  padding: 0;
-  gap: 11px 25px;
-  list-style: none;
-}
-
-.pricing-conditions li {
-  position: relative;
-  padding-left: 15px;
-  color: #85858e;
-  font-size: .75rem;
-  line-height: 1.5;
-}
-
-.pricing-conditions li::before {
-  position: absolute;
-  top: .65em;
-  left: 0;
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: #8b5cf6;
-  content: '';
-}
 
 .process-list {
   position: relative;
@@ -1344,11 +1183,9 @@ h3 {
 
 .services-grid .reveal:nth-child(2),
 .portfolio-grid .reveal:nth-child(2),
-.pricing-grid .reveal:nth-child(2),
 .process-list .reveal:nth-child(2) { transition-delay: .08s; }
 .services-grid .reveal:nth-child(3),
 .portfolio-grid .reveal:nth-child(3),
-.pricing-grid .reveal:nth-child(3),
 .process-list .reveal:nth-child(3) { transition-delay: .14s; }
 .services-grid .reveal:nth-child(4),
 .portfolio-grid .reveal:nth-child(4),
@@ -1361,10 +1198,6 @@ h3 {
   .portfolio-grid { gap: 14px; }
   .project-featured .project-visual { min-height: 490px; padding-right: 95px; }
   .project-medium .project-visual { min-height: 315px; padding: 28px 28px 0; }
-  .project-support { grid-column: span 6; }
-  .project-support:last-child { grid-column: 4 / span 6; }
-  .price-card { padding: 25px; }
-  .price-featured { transform: scale(1.02); }
   .why-section { gap: 55px; }
   .final-cta { padding: 50px; }
 }
@@ -1437,23 +1270,22 @@ h3 {
   .service-wide { grid-column: span 2; }
   .service-tall { grid-row: auto; min-height: 300px; }
   .service-tall .service-icon { margin-top: 0; margin-bottom: 64px; }
-  .portfolio-grid { grid-template-columns: 1fr 1fr; }
-  .project-featured, .project-medium, .project-support, .project-support:last-child { grid-column: span 2; transform: none; }
-  .project-featured .project-visual { min-height: 410px; padding: 40px 75px 0 32px; }
-  .project-medium .project-visual, .project-support .project-visual { min-height: 360px; padding: 30px 30px 0; }
-  .project-support .project-info { min-height: 180px; }
-  .project-card { transform: none !important; }
+  .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .portfolio-grid .project-card { grid-column: auto; min-width: 0; border-radius: 16px; transform: none !important; }
+  .portfolio-grid .project-visual { min-height: 0; padding: 0; }
+  .portfolio-grid .browser-frame { border: 0; border-radius: 0; }
+  .portfolio-grid .browser-frame img { display: block; height: auto; }
+  .portfolio-grid :is(.browser-bar, .phone-frame, .project-info p, .project-info span, .project-info strong) { display: none; }
+  .portfolio-grid .project-info { min-height: 54px; padding: 9px; gap: 4px; flex-direction: row; align-items: center; justify-content: space-between; }
+  .portfolio-grid .project-info h3 { margin: 0; font-size: clamp(.78rem, 3.5vw, 1rem); line-height: 1.2; overflow-wrap: anywhere; }
+  .portfolio-grid .project-info::after { content: "↗"; color: #b4bcff; }
   .project-card[data-project="cocos-tours"] { order: 1; }
   .project-card[data-project="romac"] { order: 2; }
   .project-card[data-project="pura-frutika"] { order: 3; }
   .project-card[data-project="urban10"] { order: 4; }
   .project-card[data-project="cerkos-cr"] { order: 5; }
-  .project-card[data-project="electricista-ya"] { order: 6; }
-  .pricing-grid { grid-template-columns: 1fr; gap: 28px; }
-  .price-card, .price-featured { width: 100%; min-height: 0; padding: 30px; transform: none; }
-  .price-description { min-height: 0; }
-  .price-card .button { margin-top: 10px; }
-  .pricing-conditions { grid-template-columns: 1fr; }
+  .project-card[data-project="la-encantada"] { order: 6; }
+  .project-card[data-project="electricista-ya"] { order: 7; }
   .process-list { grid-template-columns: 1fr; margin-top: 55px; gap: 0; }
   .process-list::before { top: 25px; bottom: 25px; left: 24px; width: 1px; height: auto; transform: scaleY(0); transform-origin: top; animation-name: process-line-mobile; }
   @keyframes process-line-mobile { to { transform: scaleY(1); } }
@@ -1485,20 +1317,6 @@ h3 {
   .service-wide { grid-column: auto; }
   .service-card { min-height: 280px; padding: 26px; }
   .service-icon, .service-tall .service-icon { margin-bottom: 52px; }
-  .project-featured, .project-medium, .project-support, .project-support:last-child { grid-column: span 2; }
-  .project-featured .project-visual, .project-medium .project-visual, .project-support .project-visual { min-height: 240px; padding: 20px 20px 0; }
-  .browser-bar { height: 25px; }
-  .phone-frame { right: 12px; bottom: -44px; width: 85px; padding: 4px; border-radius: 14px; }
-  .phone-frame img { border-radius: 10px; }
-  .phone-frame::before { top: 7px; width: 22px; height: 5px; }
-  .project-info, .project-support .project-info { min-height: 205px; padding: 25px; align-items: flex-start; flex-direction: column; gap: 20px; }
-  .project-info h3 { font-size: 1.35rem; }
-  .project-info > div > span { font-size: .75rem; }
-  .price-card, .price-featured { padding: 25px; }
-  .price-card h3 { font-size: 2.2rem; }
-  .price-top { align-items: flex-start; flex-direction: column; }
-  .pricing-conditions { padding: 25px; }
-  .pricing-conditions ul { grid-template-columns: 1fr; }
   .process-list li { grid-template-columns: 62px 1fr; }
   .final-cta { padding: 31px 24px; border-radius: 26px; }
   .final-cta .button { width: 100%; min-height: 60px; padding: 10px 18px; white-space: normal; text-align: center; }
